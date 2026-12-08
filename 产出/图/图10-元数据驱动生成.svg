@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1036" viewBox="0 0 1640 1036" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1640" height="1036" fill="#FFFFFF"/>
+<text x="40.0" y="46.0" font-size="30" font-weight="700" fill="#1B2533" text-anchor="start">图 10　元数据驱动：改配置就是改系统，界面、接口、智能体工具都从本体“长”出来</text>
+<text x="40.0" y="76.0" font-size="16" font-weight="400" fill="#566275" text-anchor="start">AI 生成的也是配置，不是代码，所以能检查、能审阅、能回滚、能重放</text>
+<text x="40.0" y="132.0" font-size="17.5" font-weight="700" fill="#1B2533" text-anchor="start">本体定义从哪来</text>
+<rect x="40.0" y="150.0" width="300.0" height="146.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1.6"/>
+<text x="52.0" y="177.1" font-size="17.5" font-weight="600" fill="#1D4FC4" text-anchor="start">人来配</text>
+<text x="52.0" y="203.1" font-size="14" font-weight="400" fill="#566275" text-anchor="start">在建模工作台里点选、填写。适合规则清楚、</text>
+<text x="52.0" y="223.1" font-size="14" font-weight="400" fill="#566275" text-anchor="start">改动不大的日常调整。</text>
+<text x="52.0" y="243.1" font-size="14" font-weight="400" fill="#566275" text-anchor="start">例：给“工单”加一个“加急原因”</text>
+<path d="M342.0 223.0 L372.6 223.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="378.0,223.0 369.8,226.8 369.8,219.2" fill="#8793A6"/>
+<rect x="40.0" y="310.0" width="300.0" height="146.0" rx="9" fill="#F8F5FF" stroke="#7A5AF8" stroke-width="1.6"/>
+<text x="52.0" y="337.1" font-size="17.5" font-weight="600" fill="#5335C9" text-anchor="start">AI 建模助手生成</text>
+<text x="52.0" y="363.1" font-size="14" font-weight="400" fill="#566275" text-anchor="start">读表结构、文档、访谈记录，出对象、关系、</text>
+<text x="52.0" y="383.1" font-size="14" font-weight="400" fill="#566275" text-anchor="start">状态、动作的草案，并标出拿不准的地方。</text>
+<text x="52.0" y="403.1" font-size="14" font-weight="400" fill="#566275" text-anchor="start">例：“我要管模具寿命”→ 一套草案</text>
+<path d="M342.0 383.0 L372.6 383.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="378.0,383.0 369.8,386.8 369.8,379.2" fill="#8793A6"/>
+<rect x="40.0" y="470.0" width="300.0" height="146.0" rx="9" fill="#F1FBFA" stroke="#12908A" stroke-width="1.6"/>
+<text x="52.0" y="497.1" font-size="17.5" font-weight="600" fill="#0B6B66" text-anchor="start">安装解决方案包</text>
+<text x="52.0" y="523.0" font-size="14" font-weight="400" fill="#566275" text-anchor="start">行业模板一键装，再把数据源重新绑定到本</text>
+<text x="52.0" y="543.0" font-size="14" font-weight="400" fill="#566275" text-anchor="start">厂的系统。</text>
+<text x="52.0" y="563.0" font-size="14" font-weight="400" fill="#566275" text-anchor="start">例：装“设备点检”包，绑本厂台账</text>
+<path d="M342.0 543.0 L372.6 543.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="378.0,543.0 369.8,546.8 369.8,539.2" fill="#8793A6"/>
+<rect x="380.0" y="150.0" width="250.0" height="466.0" rx="14" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.8"/>
+<text x="505.0" y="184.0" font-size="17.5" font-weight="700" fill="#9A5B00" text-anchor="middle">在分支上过两道关</text>
+<rect x="394.0" y="204.0" width="222.0" height="122.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="405.0" y="229.2" font-size="16.5" font-weight="600" fill="#9A5B00" text-anchor="start">设计检查（自动）</text>
+<text x="405.0" y="253.2" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">反面模式、命名、权限缺口、会</text>
+<text x="405.0" y="272.2" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">影响哪些应用和智能体。不合格</text>
+<text x="405.0" y="291.2" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">不能送审</text>
+<path d="M505.0 328.0 L505.0 336.2" stroke="#E08A00" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="505.0,341.0 501.6,333.7 508.4,333.7" fill="#E08A00"/>
+<rect x="394.0" y="342.0" width="222.0" height="122.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="405.0" y="367.2" font-size="16.5" font-weight="600" fill="#9A5B00" text-anchor="start">提案审阅（人）</text>
+<text x="405.0" y="391.2" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">业务负责人看规则对不对；本体</text>
+<text x="405.0" y="410.2" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">负责人看模型好不好。改动前后</text>
+<text x="405.0" y="429.2" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">有对比</text>
+<path d="M505.0 466.0 L505.0 474.2" stroke="#E08A00" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="505.0,479.0 501.6,471.7 508.4,471.7" fill="#E08A00"/>
+<rect x="394.0" y="480.0" width="222.0" height="122.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="405.0" y="505.2" font-size="16.5" font-weight="600" fill="#9A5B00" text-anchor="start">发布</text>
+<text x="405.0" y="529.2" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">生成新版本；数据自动迁移；随</text>
+<text x="405.0" y="548.2" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">时能回滚到上一版</text>
+<path d="M632.0 383.0 L662.0 383.0" stroke="#8793A6" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="668.0,383.0 658.9,387.2 658.9,378.8" fill="#8793A6"/>
+<rect x="670.0" y="150.0" width="260.0" height="466.0" rx="14" fill="#EAF1FF" stroke="#2F6FED" stroke-width="2.4"/>
+<text x="800.0" y="186.0" font-size="20" font-weight="700" fill="#1D4FC4" text-anchor="middle">本体定义</text>
+<text x="800.0" y="210.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="middle">一份声明式配置，带版本</text>
+<rect x="688.0" y="228.0" width="224.0" height="39.0" rx="8" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="800.0" y="253.5" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">对象类型 · 属性 · 链接</text>
+<rect x="688.0" y="275.0" width="224.0" height="39.0" rx="8" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="800.0" y="300.5" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">接口 · 值类型</text>
+<rect x="688.0" y="322.0" width="224.0" height="39.0" rx="8" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="800.0" y="347.5" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">状态机 · 事件</text>
+<rect x="688.0" y="369.0" width="224.0" height="39.0" rx="8" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="800.0" y="394.5" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">动作 · 规则 · 提交条件</text>
+<rect x="688.0" y="416.0" width="224.0" height="39.0" rx="8" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="800.0" y="441.5" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">函数登记 · 指标</text>
+<rect x="688.0" y="463.0" width="224.0" height="39.0" rx="8" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="800.0" y="488.5" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">权限策略 · 自治等级</text>
+<rect x="688.0" y="510.0" width="224.0" height="39.0" rx="8" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="800.0" y="535.5" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">智能体 · 技能</text>
+<rect x="688.0" y="557.0" width="224.0" height="39.0" rx="8" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="800.0" y="582.5" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">页面的定制覆盖</text>
+<path d="M932.0 383.0 L962.0 383.0" stroke="#8793A6" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="968.0,383.0 958.9,387.2 958.9,378.8" fill="#8793A6"/>
+<text x="970.0" y="132.0" font-size="17.5" font-weight="700" fill="#1B2533" text-anchor="start">引擎读了这份配置，自动长出六样东西</text>
+<rect x="970.0" y="150.0" width="308.0" height="146.0" rx="9" fill="#F1FBFA" stroke="#12908A" stroke-width="1.6"/>
+<text x="982.0" y="176.6" font-size="17" font-weight="600" fill="#0B6B66" text-anchor="start">① 存储与索引</text>
+<text x="982.0" y="201.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">建模式、建索引、同步数据；改模式时自动迁</text>
+<text x="982.0" y="221.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">移。</text>
+<text x="982.0" y="241.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">不用人写建表脚本</text>
+<rect x="1292.0" y="150.0" width="308.0" height="146.0" rx="9" fill="#F1FBFA" stroke="#12908A" stroke-width="1.6"/>
+<text x="1304.0" y="176.6" font-size="17" font-weight="600" fill="#0B6B66" text-anchor="start">② 接口与开发包</text>
+<text x="1304.0" y="201.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">查询接口、动作接口、按应用生成的类型化开</text>
+<text x="1304.0" y="221.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">发包。</text>
+<text x="1304.0" y="241.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">外部系统和自写应用都走它</text>
+<rect x="970.0" y="310.0" width="308.0" height="146.0" rx="9" fill="#F3FAF6" stroke="#1E8E5A" stroke-width="1.6"/>
+<text x="982.0" y="336.6" font-size="17" font-weight="600" fill="#14693F" text-anchor="start">③ 界面</text>
+<text x="982.0" y="361.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">列表、详情、表单、看板、甘特、地图、趋势</text>
+<text x="982.0" y="381.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">图。</text>
+<text x="982.0" y="401.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">标准页面零配置，要改再覆盖</text>
+<rect x="1292.0" y="310.0" width="308.0" height="146.0" rx="9" fill="#F3FAF6" stroke="#1E8E5A" stroke-width="1.6"/>
+<text x="1304.0" y="336.6" font-size="17" font-weight="600" fill="#14693F" text-anchor="start">④ 智能体的工具</text>
+<text x="1304.0" y="361.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">每个动作、函数、对象查询自动成为工具，说</text>
+<text x="1304.0" y="381.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">明取自元数据。</text>
+<text x="1304.0" y="401.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">加一个动作，智能体就多一样本事</text>
+<rect x="970.0" y="470.0" width="308.0" height="146.0" rx="9" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.6"/>
+<text x="982.0" y="496.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">⑤ 权限与审计</text>
+<text x="982.0" y="521.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">每次读写自动过权限、自动留痕，不用各个应</text>
+<text x="982.0" y="541.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">用自己写。</text>
+<text x="982.0" y="561.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">新对象一出生就受保护</text>
+<rect x="1292.0" y="470.0" width="308.0" height="146.0" rx="9" fill="#F8F5FF" stroke="#7A5AF8" stroke-width="1.6"/>
+<text x="1304.0" y="496.6" font-size="17" font-weight="600" fill="#5335C9" text-anchor="start">⑥ 问数的语义</text>
+<text x="1304.0" y="521.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">名称、别名、描述、指标进入检索，能被大白</text>
+<text x="1304.0" y="541.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">话问到。</text>
+<text x="1304.0" y="561.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">新对象当天就能问</text>
+<text x="40.0" y="666.0" font-size="17.5" font-weight="700" fill="#1B2533" text-anchor="start">元数据怎么变成界面（举例）</text>
+<rect x="40.0" y="684.0" width="381.0" height="78.0" rx="10" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="54.0" y="714.0" font-size="15" font-weight="700" fill="#1D4FC4" text-anchor="start">标为“突出”的属性</text>
+<text x="54.0" y="741.0" font-size="14.5" font-weight="500" fill="#1B2533" text-anchor="start">→ 列表的列、详情页顶部的卡片</text>
+<rect x="433.0" y="684.0" width="381.0" height="78.0" rx="10" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="447.0" y="714.0" font-size="15" font-weight="700" fill="#1D4FC4" text-anchor="start">取值不多的属性</text>
+<text x="447.0" y="741.0" font-size="14.5" font-weight="500" fill="#1B2533" text-anchor="start">→ 筛选器</text>
+<rect x="826.0" y="684.0" width="381.0" height="78.0" rx="10" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="840.0" y="714.0" font-size="15" font-weight="700" fill="#1D4FC4" text-anchor="start">值类型和约束</text>
+<text x="840.0" y="741.0" font-size="14.5" font-weight="500" fill="#1B2533" text-anchor="start">→ 输入时的校验</text>
+<rect x="1219.0" y="684.0" width="381.0" height="78.0" rx="10" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="1233.0" y="714.0" font-size="15" font-weight="700" fill="#1D4FC4" text-anchor="start">动作的参数</text>
+<text x="1233.0" y="741.0" font-size="14.5" font-weight="500" fill="#1B2533" text-anchor="start">→ 表单里的控件</text>
+<rect x="40.0" y="774.0" width="381.0" height="78.0" rx="10" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="54.0" y="804.0" font-size="15" font-weight="700" fill="#1D4FC4" text-anchor="start">提交条件</text>
+<text x="54.0" y="831.0" font-size="14.5" font-weight="500" fill="#1B2533" text-anchor="start">→ 按钮能不能点 + 不能点时的提示</text>
+<rect x="433.0" y="774.0" width="381.0" height="78.0" rx="10" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="447.0" y="804.0" font-size="15" font-weight="700" fill="#1D4FC4" text-anchor="start">状态机</text>
+<text x="447.0" y="831.0" font-size="14.5" font-weight="500" fill="#1B2533" text-anchor="start">→ 看板的分栏、“下一步能做什么”</text>
+<rect x="826.0" y="774.0" width="381.0" height="78.0" rx="10" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="840.0" y="804.0" font-size="15" font-weight="700" fill="#1D4FC4" text-anchor="start">实现了“可排程”接口</text>
+<text x="840.0" y="831.0" font-size="14.5" font-weight="500" fill="#1B2533" text-anchor="start">→ 直接出现在甘特图里</text>
+<rect x="1219.0" y="774.0" width="381.0" height="78.0" rx="10" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="1233.0" y="804.0" font-size="15" font-weight="700" fill="#1D4FC4" text-anchor="start">时间序列 / 地理位置</text>
+<text x="1233.0" y="831.0" font-size="14.5" font-weight="500" fill="#1B2533" text-anchor="start">→ 趋势图 / 地图</text>
+<rect x="40.0" y="876.0" width="1560.0" height="124.0" rx="14" fill="#F8F9FB" stroke="#8793A6" stroke-width="1.4"/>
+<text x="60.0" y="908.0" font-size="17" font-weight="700" fill="#1B2533" text-anchor="start">三种扩展深度，都登记回本体、走同一套治理</text>
+<rect x="60.0" y="924.0" width="477.3" height="60.0" rx="10" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.4"/>
+<text x="74.0" y="950.0" font-size="16" font-weight="700" fill="#14693F" text-anchor="start">只配置</text>
+<text x="74.0" y="972.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">新对象、新表单、新看板、新规则</text>
+<path d="M543.3 954.0 L569.9 954.0" stroke="#8793A6" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="575.3,954.0 567.2,957.8 567.2,950.2" fill="#8793A6"/>
+<rect x="581.3" y="924.0" width="477.3" height="60.0" rx="10" fill="#FFFFFF" stroke="#12908A" stroke-width="1.4"/>
+<text x="595.3" y="950.0" font-size="16" font-weight="700" fill="#0B6B66" text-anchor="start">少量逻辑</text>
+<text x="595.3" y="972.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">表达式、规则块、流程块</text>
+<path d="M1064.7 954.0 L1091.3 954.0" stroke="#8793A6" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1096.7,954.0 1088.5,957.8 1088.5,950.2" fill="#8793A6"/>
+<rect x="1102.7" y="924.0" width="477.3" height="60.0" rx="10" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.4"/>
+<text x="1116.7" y="950.0" font-size="16" font-weight="700" fill="#5335C9" text-anchor="start">专业代码</text>
+<text x="1116.7" y="972.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">函数、连接器、自定义界面组件</text>
+</svg>

@@ -1,0 +1,17 @@
+# 视频及其截帧
+*.MP4
+*.mp4
+_work/video*/
+# Palantir 官方文档原文、中文译本及其全文提取（版权内容，公开仓库不放）
+Palantir本体文档/
+Palantir_Ontology_中文翻译版.pdf
+_work/pdf/full.txt
+# 编译产物和系统文件
+_work/tools/frames
+_work/tools/montage
+_work/tools/ocrtest
+_work/tools/pdftext
+_work/tools/vocr
+_work/tools/vproc
+.DS_Store
+*.x2.svg

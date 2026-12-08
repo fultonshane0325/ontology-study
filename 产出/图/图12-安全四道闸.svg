@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="758" viewBox="0 0 1640 758" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1640" height="758" fill="#FFFFFF"/>
+<text x="40.0" y="46.0" font-size="30" font-weight="700" fill="#1B2533" text-anchor="start">图 12　安全：人和智能体过同样的四道闸</text>
+<text x="40.0" y="76.0" font-size="16" font-weight="400" fill="#566275" text-anchor="start">权限、规则、审计都在本体这一层统一判定，不散在各个应用里</text>
+<rect x="40.0" y="110.0" width="250.0" height="404.0" rx="14" fill="#F8F9FB" stroke="#8793A6" stroke-width="1.6"/>
+<text x="165.0" y="144.0" font-size="18" font-weight="700" fill="#1B2533" text-anchor="middle">谁在请求</text>
+<rect x="54.0" y="162.0" width="222.0" height="150.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="66.0" y="189.1" font-size="17.5" font-weight="600" fill="#9A5B00" text-anchor="start">人</text>
+<text x="66.0" y="215.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">账号、岗位、所属组织、被授予</text>
+<text x="66.0" y="234.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">的角色</text>
+<rect x="54.0" y="326.0" width="222.0" height="172.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="66.0" y="353.1" font-size="17.5" font-weight="600" fill="#14693F" text-anchor="start">智能体</text>
+<text x="66.0" y="379.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">权限继承自交办它的人，或它所</text>
+<text x="66.0" y="398.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">属的项目。只能更小，不能更大。</text>
+<text x="66.0" y="417.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">它没有“超级账号”</text>
+<path d="M292.0 312.0 L320.0 312.0" stroke="#8793A6" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="326.0,312.0 316.9,316.2 316.9,307.8" fill="#8793A6"/>
+<rect x="330.0" y="110.0" width="234.0" height="404.0" rx="14" fill="#F8F5FF" stroke="#7A5AF8" stroke-width="1.8"/>
+<rect x="344.0" y="124.0" width="64.0" height="28.0" rx="14" fill="#7A5AF8"/>
+<text x="376.0" y="143.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">第一道</text>
+<text x="344.0" y="182.0" font-size="18.5" font-weight="700" fill="#5335C9" text-anchor="start">身份与范围</text>
+<text x="344.0" y="212.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">是谁？这个应用或智能体被允许</text>
+<text x="344.0" y="232.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">碰哪些对象类型、哪些动作、带</text>
+<text x="344.0" y="252.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">哪些标记的数据？不在白名单里</text>
+<text x="344.0" y="272.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">的工具根本看不见</text>
+<rect x="344.0" y="312.0" width="206.0" height="110.0" rx="10" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.1"/>
+<text x="356.0" y="334.0" font-size="12.5" font-weight="700" fill="#5335C9" text-anchor="start">举例</text>
+<text x="356.0" y="356.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">质量智能体根本看不到“付款”</text>
+<text x="356.0" y="375.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">这个动作，也查不到工资数据</text>
+<rect x="344.0" y="436.0" width="206.0" height="62.0" rx="10" fill="#FFFFFF" stroke="#D93025" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="447.0" y="462.0" font-size="14.5" font-weight="700" fill="#B3261E" text-anchor="middle">不过 → 拦下</text>
+<text x="447.0" y="484.0" font-size="13" font-weight="400" fill="#566275" text-anchor="middle">并说明原因，记一笔</text>
+<path d="M566.0 312.0 L575.2 312.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="580.0,312.0 572.7,315.4 572.7,308.6" fill="#8793A6"/>
+<rect x="582.0" y="110.0" width="234.0" height="404.0" rx="14" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1.8"/>
+<rect x="596.0" y="124.0" width="64.0" height="28.0" rx="14" fill="#2F6FED"/>
+<text x="628.0" y="143.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">第二道</text>
+<text x="596.0" y="182.0" font-size="18.5" font-weight="700" fill="#1D4FC4" text-anchor="start">数据权限</text>
+<text x="596.0" y="212.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">能看到哪些对象（行）、哪些属</text>
+<text x="596.0" y="232.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">性（列）。看不到的直接不出现，</text>
+<text x="596.0" y="252.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">不是查出来再藏。给大模型的</text>
+<text x="596.0" y="272.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">上下文同样过这一道</text>
+<rect x="596.0" y="312.0" width="206.0" height="110.0" rx="10" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.1"/>
+<text x="608.0" y="334.0" font-size="12.5" font-weight="700" fill="#1D4FC4" text-anchor="start">举例</text>
+<text x="608.0" y="356.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">一厂的质量工程师问“不合格</text>
+<text x="608.0" y="375.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">批次有多少”，数到的只有一</text>
+<text x="608.0" y="394.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">厂的</text>
+<rect x="596.0" y="436.0" width="206.0" height="62.0" rx="10" fill="#FFFFFF" stroke="#D93025" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="699.0" y="462.0" font-size="14.5" font-weight="700" fill="#B3261E" text-anchor="middle">不过 → 拦下</text>
+<text x="699.0" y="484.0" font-size="13" font-weight="400" fill="#566275" text-anchor="middle">并说明原因，记一笔</text>
+<path d="M818.0 312.0 L827.2 312.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="832.0,312.0 824.7,315.4 824.7,308.6" fill="#8793A6"/>
+<rect x="834.0" y="110.0" width="234.0" height="404.0" rx="14" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.8"/>
+<rect x="848.0" y="124.0" width="64.0" height="28.0" rx="14" fill="#E08A00"/>
+<text x="880.0" y="143.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">第三道</text>
+<text x="848.0" y="182.0" font-size="18.5" font-weight="700" fill="#9A5B00" text-anchor="start">动作权限与提交条件</text>
+<text x="848.0" y="212.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">这个人能提交这个动作吗？业务</text>
+<text x="848.0" y="232.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">条件满足吗？在沙箱里可以宽，</text>
+<text x="848.0" y="252.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">对真实数据要严。不满足就告诉</text>
+<text x="848.0" y="272.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">他为什么</text>
+<rect x="848.0" y="312.0" width="206.0" height="110.0" rx="10" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.1"/>
+<text x="860.0" y="334.0" font-size="12.5" font-weight="700" fill="#9A5B00" text-anchor="start">举例</text>
+<text x="860.0" y="356.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">批次还有没关闭的偏差，“放</text>
+<text x="860.0" y="375.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">行”按钮是灰的，并写明差哪</text>
+<text x="860.0" y="394.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">一步</text>
+<rect x="848.0" y="436.0" width="206.0" height="62.0" rx="10" fill="#FFFFFF" stroke="#D93025" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="951.0" y="462.0" font-size="14.5" font-weight="700" fill="#B3261E" text-anchor="middle">不过 → 拦下</text>
+<text x="951.0" y="484.0" font-size="13" font-weight="400" fill="#566275" text-anchor="middle">并说明原因，记一笔</text>
+<path d="M1070.0 312.0 L1079.2 312.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="1084.0,312.0 1076.7,315.4 1076.7,308.6" fill="#8793A6"/>
+<rect x="1086.0" y="110.0" width="234.0" height="404.0" rx="14" fill="#F3FAF6" stroke="#1E8E5A" stroke-width="1.8"/>
+<rect x="1100.0" y="124.0" width="64.0" height="28.0" rx="14" fill="#1E8E5A"/>
+<text x="1132.0" y="143.0" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">第四道</text>
+<text x="1100.0" y="182.0" font-size="18.5" font-weight="700" fill="#14693F" text-anchor="start">自治等级</text>
+<text x="1100.0" y="212.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">这类动作现在是自动，还是要人</text>
+<text x="1100.0" y="232.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">批？要批就存成提案，带着证据</text>
+<text x="1100.0" y="252.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">送到负责人的收件箱</text>
+<rect x="1100.0" y="312.0" width="206.0" height="110.0" rx="10" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.1"/>
+<text x="1112.0" y="334.0" font-size="12.5" font-weight="700" fill="#14693F" text-anchor="start">举例</text>
+<text x="1112.0" y="356.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">“冻结批次”已放成自动；“报</text>
+<text x="1112.0" y="375.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">废”仍要质量经理批</text>
+<rect x="1100.0" y="436.0" width="206.0" height="62.0" rx="10" fill="#FFFFFF" stroke="#D93025" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="1203.0" y="462.0" font-size="14.5" font-weight="700" fill="#B3261E" text-anchor="middle">不过 → 拦下</text>
+<text x="1203.0" y="484.0" font-size="13" font-weight="400" fill="#566275" text-anchor="middle">并说明原因，记一笔</text>
+<path d="M1322.0 312.0 L1350.0 312.0" stroke="#8793A6" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="1356.0,312.0 1346.9,316.2 1346.9,307.8" fill="#8793A6"/>
+<rect x="1360.0" y="110.0" width="240.0" height="404.0" rx="14" fill="#F1FBFA" stroke="#12908A" stroke-width="1.8"/>
+<text x="1480.0" y="144.0" font-size="18" font-weight="700" fill="#0B6B66" text-anchor="middle">全过了</text>
+<rect x="1374.0" y="162.0" width="212.0" height="150.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.3"/>
+<text x="1386.0" y="189.1" font-size="17.5" font-weight="600" fill="#0B6B66" text-anchor="start">执行</text>
+<text x="1386.0" y="215.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">一个事务：先回写外部系统，</text>
+<text x="1386.0" y="234.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">成功后提交本体；失败就都不</text>
+<text x="1386.0" y="253.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">改</text>
+<rect x="1374.0" y="326.0" width="212.0" height="172.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.3"/>
+<text x="1386.0" y="353.1" font-size="17.5" font-weight="600" fill="#0B6B66" text-anchor="start">留痕</text>
+<text x="1386.0" y="379.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">决策记录（谁、何时、凭什么、</text>
+<text x="1386.0" y="398.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">改了什么）、编辑历史、智</text>
+<text x="1386.0" y="417.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">能体运行轨迹。日志本身也受</text>
+<text x="1386.0" y="436.1" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">权限保护</text>
+<rect x="40.0" y="544.0" width="378.0" height="100.0" rx="9" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="54.0" y="572.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">最小权限，默认从严</text>
+<text x="54.0" y="597.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">先关着，按需要一点点开；不为了安全去复制对象类型</text>
+<rect x="434.0" y="544.0" width="378.0" height="100.0" rx="9" fill="#F8F5FF" stroke="#7A5AF8" stroke-width="1.3"/>
+<text x="448.0" y="572.6" font-size="17" font-weight="600" fill="#5335C9" text-anchor="start">标记跟着数据走</text>
+<text x="448.0" y="597.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">导出、给下游、进大模型上下文，敏感标记都带着</text>
+<rect x="828.0" y="544.0" width="378.0" height="100.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1.3"/>
+<text x="842.0" y="572.6" font-size="17" font-weight="600" fill="#1D4FC4" text-anchor="start">权限按业务语义定</text>
+<text x="842.0" y="597.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">“质量工程师只能看本厂的批次”，而不是“能读哪张表”</text>
+<rect x="1222.0" y="544.0" width="378.0" height="100.0" rx="9" fill="#FFF6F5" stroke="#D93025" stroke-width="1.3"/>
+<text x="1236.0" y="572.6" font-size="17" font-weight="600" fill="#B3261E" text-anchor="start">设备控制单独加锁</text>
+<text x="1236.0" y="597.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">只发受控指令，过安全联锁；默认要人批；控制回路不经</text>
+<text x="1236.0" y="617.6" font-size="14" font-weight="400" fill="#566275" text-anchor="start">过大模型</text>
+<rect x="40.0" y="662.0" width="1560.0" height="62.0" rx="12" fill="#F8F9FB" stroke="#8793A6" stroke-width="1.3"/>
+<text x="60.0" y="699.0" font-size="15" font-weight="400" fill="#1B2533" text-anchor="start">为什么统一在本体层判：应用、智能体、接入方式可以有很多，规矩只有一份。绕过这一层的读写，既没人拦，事后也查不清是谁让它改的。</text>
+</svg>

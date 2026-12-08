@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1010" viewBox="0 0 1640 1010" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1640" height="1010" fill="#FFFFFF"/>
+<text x="40.0" y="46.0" font-size="30" font-weight="700" fill="#1B2533" text-anchor="start">图 8　智能问数：一句大白话是怎么变成一个可信的数的</text>
+<text x="40.0" y="76.0" font-size="16" font-weight="400" fill="#566275" text-anchor="start">它不是让大模型直接对着上千张表写查询，而是在本体的业务语义上一步步走，每一步都给人看</text>
+<rect x="40.0" y="100.0" width="760.0" height="58.0" rx="29" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.6"/>
+<text x="66.0" y="136.0" font-size="19" font-weight="700" fill="#9A5B00" text-anchor="start">“上个月二号线一次合格率为什么掉了？”</text>
+<text x="820.0" y="136.0" font-size="14.5" font-weight="400" fill="#566275" text-anchor="start">← 提问人：质量经理（只能看到自己有权限的工厂和数据）</text>
+<rect x="40.0" y="186.0" width="204.0" height="168.0" rx="9" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.8"/>
+<text x="52.0" y="212.6" font-size="17" font-weight="600" fill="#5335C9" text-anchor="start">① 听懂</text>
+<text x="52.0" y="237.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">要的是查数、对比、找原因还</text>
+<text x="52.0" y="256.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">是预测？缺条件就先反问</text>
+<path d="M246.0 270.0 L258.6 270.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="264.0,270.0 255.8,273.8 255.8,266.2" fill="#8793A6"/>
+<rect x="266.0" y="186.0" width="204.0" height="168.0" rx="9" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.8"/>
+<text x="278.0" y="212.6" font-size="17" font-weight="600" fill="#1D4FC4" text-anchor="start">② 找语义</text>
+<text x="278.0" y="237.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">在本体里找对象、属性、指标；</text>
+<text x="278.0" y="256.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">多个说法一起搜，认别名和</text>
+<text x="278.0" y="275.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">行话</text>
+<path d="M472.0 270.0 L484.6 270.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="490.0,270.0 481.8,273.8 481.8,266.2" fill="#8793A6"/>
+<rect x="492.0" y="186.0" width="204.0" height="168.0" rx="9" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.8"/>
+<text x="504.0" y="212.6" font-size="17" font-weight="600" fill="#1D4FC4" text-anchor="start">③ 出查询计划</text>
+<text x="504.0" y="237.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">筛选 → 沿关系跳 → 聚合；有</text>
+<text x="504.0" y="256.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">现成指标就用指标，不自己拼</text>
+<text x="504.0" y="275.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">口径</text>
+<path d="M698.0 270.0 L710.6 270.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="716.0,270.0 707.8,273.8 707.8,266.2" fill="#8793A6"/>
+<rect x="718.0" y="186.0" width="204.0" height="168.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.8"/>
+<text x="730.0" y="212.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">④ 权限内执行</text>
+<text x="730.0" y="237.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">以提问人的身份查；看不到的</text>
+<text x="730.0" y="256.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">数据自动不出现</text>
+<path d="M924.0 270.0 L936.6 270.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="942.0,270.0 933.8,273.8 933.8,266.2" fill="#8793A6"/>
+<rect x="944.0" y="186.0" width="204.0" height="168.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.8"/>
+<text x="956.0" y="212.6" font-size="17" font-weight="600" fill="#0B6B66" text-anchor="start">⑤ 自查</text>
+<text x="956.0" y="237.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">口径对不对、量级合不合理、</text>
+<text x="956.0" y="256.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">有没有空值和重复计算</text>
+<path d="M1150.0 270.0 L1162.6 270.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="1168.0,270.0 1159.8,273.8 1159.8,266.2" fill="#8793A6"/>
+<rect x="1170.0" y="186.0" width="204.0" height="168.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.8"/>
+<text x="1182.0" y="212.6" font-size="17" font-weight="600" fill="#14693F" text-anchor="start">⑥ 回答</text>
+<text x="1182.0" y="237.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">数 + 图 + 一句结论 + 口径和范</text>
+<text x="1182.0" y="256.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">围 + 能点开的来源对象</text>
+<path d="M1376.0 270.0 L1388.6 270.0" stroke="#8793A6" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<polygon points="1394.0,270.0 1385.8,273.8 1385.8,266.2" fill="#8793A6"/>
+<rect x="1396.0" y="186.0" width="204.0" height="168.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.8"/>
+<text x="1408.0" y="212.6" font-size="17" font-weight="600" fill="#14693F" text-anchor="start">⑦ 接着聊</text>
+<text x="1408.0" y="237.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">追问、下钻、换维度；该处理</text>
+<text x="1408.0" y="256.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">的事直接起一个动作提案</text>
+<rect x="40.0" y="378.0" width="1560.0" height="104.0" rx="12" fill="#F8F9FB" stroke="#8793A6" stroke-width="1.3"/>
+<text x="60.0" y="408.0" font-size="16" font-weight="700" fill="#1B2533" text-anchor="start">这一问实际走的路</text>
+<text x="60.0" y="434.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">找到指标“一次合格率”和对象“产线、工序任务、检验单、物料批次、设备” → 按周算二号线的合格率，看到第三周起下降 → 沿关系下钻：按工序、按设备、按物料批次分别拆 → 发现下降集中在某一批来料 → 回答并附上那一批次的对象</text>
+<text x="60.0" y="455.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">链接，问“要不要发起批次复检？”</text>
+<text x="40.0" y="522.0" font-size="18" font-weight="700" fill="#1B2533" text-anchor="start">它靠什么答得准</text>
+<rect x="40.0" y="540.0" width="372.0" height="118.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1.3"/>
+<text x="52.0" y="566.6" font-size="17" font-weight="600" fill="#1D4FC4" text-anchor="start">本体元数据</text>
+<text x="52.0" y="591.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">对象、属性、关系的名称、别名、描述、示例值。名字起</text>
+<text x="52.0" y="610.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">得清楚，问数才准</text>
+<rect x="428.0" y="540.0" width="372.0" height="118.0" rx="9" fill="#F1FBFA" stroke="#12908A" stroke-width="1.3"/>
+<text x="440.0" y="566.6" font-size="17" font-weight="600" fill="#0B6B66" text-anchor="start">指标口径库</text>
+<text x="440.0" y="591.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">每个指标的公式、可切维度、时间粒度、负责人。同一个</text>
+<text x="440.0" y="610.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">词只有一个算法</text>
+<rect x="40.0" y="672.0" width="372.0" height="118.0" rx="9" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="52.0" y="698.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">提问人的权限</text>
+<text x="52.0" y="723.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">行、列、单元格级权限在查询时自动生效，问数不会绕过</text>
+<rect x="428.0" y="672.0" width="372.0" height="118.0" rx="9" fill="#F8F5FF" stroke="#7A5AF8" stroke-width="1.3"/>
+<text x="440.0" y="698.6" font-size="17" font-weight="600" fill="#5335C9" text-anchor="start">问答题库</text>
+<text x="440.0" y="723.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">一批标准问题和标准答案。每次改本体、换模型都回归一</text>
+<text x="440.0" y="742.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">遍</text>
+<text x="840.0" y="522.0" font-size="18" font-weight="700" fill="#1B2533" text-anchor="start">四级问题，四类工具</text>
+<rect x="840.0" y="540.0" width="760.0" height="54.0" rx="10" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.4"/>
+<rect x="840.0" y="540.0" width="190.0" height="54.0" rx="10" fill="#EAF1FF" stroke="#2F6FED" stroke-width="1.4"/>
+<text x="935.0" y="574.0" font-size="17" font-weight="700" fill="#1D4FC4" text-anchor="middle">发生了什么</text>
+<text x="1050.0" y="574.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">聚合查询、指标、趋势图</text>
+<rect x="840.0" y="604.0" width="760.0" height="54.0" rx="10" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.4"/>
+<rect x="840.0" y="604.0" width="190.0" height="54.0" rx="10" fill="#F1ECFF" stroke="#7A5AF8" stroke-width="1.4"/>
+<text x="935.0" y="638.0" font-size="17" font-weight="700" fill="#5335C9" text-anchor="middle">为什么</text>
+<text x="1050.0" y="638.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">下钻、贡献度拆解、沿关系追溯</text>
+<rect x="840.0" y="668.0" width="760.0" height="54.0" rx="10" fill="#FFFFFF" stroke="#12908A" stroke-width="1.4"/>
+<rect x="840.0" y="668.0" width="190.0" height="54.0" rx="10" fill="#E3F6F5" stroke="#12908A" stroke-width="1.4"/>
+<text x="935.0" y="702.0" font-size="17" font-weight="700" fill="#0B6B66" text-anchor="middle">会怎样</text>
+<text x="1050.0" y="702.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">调用已注册的预测模型</text>
+<rect x="840.0" y="732.0" width="760.0" height="54.0" rx="10" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.4"/>
+<rect x="840.0" y="732.0" width="190.0" height="54.0" rx="10" fill="#E6F5EC" stroke="#1E8E5A" stroke-width="1.4"/>
+<text x="935.0" y="766.0" font-size="17" font-weight="700" fill="#14693F" text-anchor="middle">怎么办</text>
+<text x="1050.0" y="766.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">场景推演 + 动作提案，交人决定</text>
+<rect x="40.0" y="826.0" width="770.0" height="140.0" rx="12" fill="#FFF6F5" stroke="#D93025" stroke-width="1.4"/>
+<text x="60.0" y="858.0" font-size="17" font-weight="700" fill="#B3261E" text-anchor="start">答不了怎么办</text>
+<text x="60.0" y="886.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">明说答不了、差什么（缺对象、缺关系、缺指标，还是没权限），不硬编一个数。问题记进“本体缺口清单”，由本</text>
+<text x="60.0" y="907.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">体负责人决定补不补。</text>
+<rect x="830.0" y="826.0" width="770.0" height="140.0" rx="12" fill="#F3FAF6" stroke="#1E8E5A" stroke-width="1.4"/>
+<text x="850.0" y="858.0" font-size="17" font-weight="700" fill="#14693F" text-anchor="start">和“让大模型直接写查询语句”比，好在哪</text>
+<text x="850.0" y="886.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">不用面对上千张表和缩写字段；同一个指标只有一个口径；权限自动生效；每个数都能追到来源对象；问到最后能</text>
+<text x="850.0" y="907.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">直接变成行动。</text>
+</svg>

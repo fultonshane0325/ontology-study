@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1090" viewBox="0 0 1640 1090" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1640" height="1090" fill="#FFFFFF"/>
+<text x="40.0" y="46.0" font-size="30" font-weight="700" fill="#1B2533" text-anchor="start">图 9　智能排产：规则写进代码，算交给求解器，判断留给大模型，拍板留给人</text>
+<text x="40.0" y="76.0" font-size="16" font-weight="400" fill="#566275" text-anchor="start">所有方案先在沙箱里排，选定后才作为一批动作提交并回写</text>
+<rect x="40.0" y="100.0" width="330.0" height="620.0" rx="14" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1.8"/>
+<text x="60.0" y="134.0" font-size="18.5" font-weight="700" fill="#1D4FC4" text-anchor="start">输入：都在本体里</text>
+<rect x="56.0" y="152.0" width="298.0" height="128.0" rx="9" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.3"/>
+<text x="68.0" y="178.6" font-size="17" font-weight="600" fill="#1D4FC4" text-anchor="start">要排的任务</text>
+<text x="68.0" y="203.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">工单拆出的工序任务：工时、先后顺序、需要</text>
+<text x="68.0" y="222.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">的设备类型和资质</text>
+<rect x="56.0" y="292.0" width="298.0" height="128.0" rx="9" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.3"/>
+<text x="68.0" y="318.6" font-size="17" font-weight="600" fill="#1D4FC4" text-anchor="start">资源</text>
+<text x="68.0" y="343.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">设备、产线、人员、模具：能力、日历、当前</text>
+<text x="68.0" y="362.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">状态</text>
+<rect x="56.0" y="432.0" width="298.0" height="128.0" rx="9" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.3"/>
+<text x="68.0" y="458.6" font-size="17" font-weight="600" fill="#1D4FC4" text-anchor="start">约束和目标</text>
+<text x="68.0" y="483.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">交期、物料齐套、换型、负荷、用电峰谷、安</text>
+<text x="68.0" y="502.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">全</text>
+<rect x="56.0" y="572.0" width="298.0" height="128.0" rx="9" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.3"/>
+<text x="68.0" y="598.6" font-size="17" font-weight="600" fill="#1D4FC4" text-anchor="start">实时情况</text>
+<text x="68.0" y="623.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">报工进度、设备状态、到料情况、插单</text>
+<rect x="400.0" y="100.0" width="640.0" height="620.0" rx="14" fill="#F3FAF6" stroke="#1E8E5A" stroke-width="1.8"/>
+<text x="420.0" y="134.0" font-size="18.5" font-weight="700" fill="#14693F" text-anchor="start">排产引擎：三样东西各管一段</text>
+<rect x="416.0" y="152.0" width="194.7" height="256.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.8"/>
+<text x="428.0" y="179.5" font-size="18" font-weight="600" fill="#9A5B00" text-anchor="start">约束库</text>
+<text x="428.0" y="206.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">一条规则一个函数。硬约束：</text>
+<text x="428.0" y="225.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">工艺顺序、资源不能同时</text>
+<text x="428.0" y="244.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">占、物料没齐不开工、资质、</text>
+<text x="428.0" y="263.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">日历。软约束：交期优先、</text>
+<text x="428.0" y="282.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">少换型、负荷均衡。每条</text>
+<text x="428.0" y="301.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">都回答：过 / 不过 / 不适用，</text>
+<text x="428.0" y="320.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">为什么</text>
+<rect x="622.7" y="152.0" width="194.7" height="256.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.8"/>
+<text x="634.7" y="179.5" font-size="18" font-weight="600" fill="#0B6B66" text-anchor="start">求解器</text>
+<text x="634.7" y="206.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">负责“算”。启发式规则、约</text>
+<text x="634.7" y="225.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">束规划、数学规划，按问题</text>
+<text x="634.7" y="244.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">规模选用。它算得快、算得</text>
+<text x="634.7" y="263.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">准，但不懂“这周先保哪个客</text>
+<text x="634.7" y="282.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">户”</text>
+<rect x="829.3" y="152.0" width="194.7" height="256.0" rx="9" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.8"/>
+<text x="841.3" y="179.5" font-size="18" font-weight="600" fill="#5335C9" text-anchor="start">大模型</text>
+<text x="841.3" y="206.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">负责“判断”。把临时要求变</text>
+<text x="841.3" y="225.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">成权重和约束；挑求解策略；</text>
+<text x="841.3" y="244.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">解释为什么这么排；比较</text>
+<text x="841.3" y="263.5" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">方案的得失。它不直接排</text>
+<rect x="416.0" y="428.0" width="608.0" height="276.0" rx="12" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.6"/>
+<text x="432.0" y="460.0" font-size="17.5" font-weight="700" fill="#14693F" text-anchor="start">场景沙箱：几个方案并排比</text>
+<text x="432.0" y="484.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">每个方案都是在一份隔离的副本上施加一组动作，不碰真实计划</text>
+<rect x="432.0" y="500.0" width="185.3" height="186.0" rx="10" fill="#F3FAF6" stroke="#1E8E5A" stroke-width="1.4"/>
+<text x="444.0" y="528.0" font-size="17" font-weight="700" fill="#14693F" text-anchor="start">方案甲</text>
+<rect x="548.8" y="510.0" width="58.5" height="26.0" rx="13" fill="#1E8E5A"/>
+<text x="578.1" y="528.0" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">保交期</text>
+<text x="444.0" y="556.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">全部按期；周六加一个班</text>
+<text x="444.0" y="624.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 硬约束全过</text>
+<text x="444.0" y="646.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 软约束得分</text>
+<text x="444.0" y="668.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 回写影响面</text>
+<rect x="627.3" y="500.0" width="185.3" height="186.0" rx="10" fill="#F1FBFA" stroke="#12908A" stroke-width="1.4"/>
+<text x="639.3" y="528.0" font-size="17" font-weight="700" fill="#0B6B66" text-anchor="start">方案乙</text>
+<rect x="744.2" y="510.0" width="58.5" height="26.0" rx="13" fill="#12908A"/>
+<text x="773.4" y="528.0" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">少换型</text>
+<text x="639.3" y="556.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">换型少两次；两张单晚一</text>
+<text x="639.3" y="576.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">天</text>
+<text x="639.3" y="624.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 硬约束全过</text>
+<text x="639.3" y="646.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 软约束得分</text>
+<text x="639.3" y="668.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 回写影响面</text>
+<rect x="822.7" y="500.0" width="185.3" height="186.0" rx="10" fill="#F8F5FF" stroke="#7A5AF8" stroke-width="1.4"/>
+<text x="834.7" y="528.0" font-size="17" font-weight="700" fill="#5335C9" text-anchor="start">方案丙</text>
+<rect x="926.0" y="510.0" width="72.0" height="26.0" rx="13" fill="#7A5AF8"/>
+<text x="962.0" y="528.0" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">均衡负荷</text>
+<text x="834.7" y="556.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">没有设备超负荷；一张单</text>
+<text x="834.7" y="576.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">晚一天</text>
+<text x="834.7" y="624.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 硬约束全过</text>
+<text x="834.7" y="646.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 软约束得分</text>
+<text x="834.7" y="668.0" font-size="13" font-weight="400" fill="#566275" text-anchor="start">· 回写影响面</text>
+<rect x="1070.0" y="100.0" width="530.0" height="620.0" rx="14" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.8"/>
+<text x="1090.0" y="134.0" font-size="18.5" font-weight="700" fill="#9A5B00" text-anchor="start">拍板和落地</text>
+<rect x="1086.0" y="152.0" width="498.0" height="170.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="1098.0" y="178.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">排产工作台（甘特图）</text>
+<text x="1098.0" y="203.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">任务是块，资源是行。拖一下，规则立刻重算：硬约束亮红，软约束亮橙。选中</text>
+<text x="1098.0" y="222.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">一个任务，高亮能放的位置；右键“帮我找个位置”</text>
+<rect x="1086.0" y="334.0" width="498.0" height="150.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="1098.0" y="360.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">谁来定</text>
+<text x="1098.0" y="385.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">在授权内（比如只在同组设备间挪、不影响交期）：自动采纳。超出授权（要改</text>
+<text x="1098.0" y="404.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">客户交期、要加班）：计划员在几个方案里选</text>
+<rect x="1086.0" y="496.0" width="498.0" height="84.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="1098.0" y="522.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">提交</text>
+<text x="1098.0" y="547.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">一批动作，一个事务，一起成功或一起不做</text>
+<rect x="1086.0" y="592.0" width="498.0" height="104.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="1098.0" y="618.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">回写</text>
+<text x="1098.0" y="643.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">生产执行系统：派工。ERP：交期。仓储：配送。通知：班组和相关人</text>
+<path d="M372.0 410.0 L392.0 410.0" stroke="#8793A6" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="398.0,410.0 388.9,414.2 388.9,405.8" fill="#8793A6"/>
+<path d="M1042.0 410.0 L1062.0 410.0" stroke="#8793A6" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="1068.0,410.0 1058.9,414.2 1058.9,405.8" fill="#8793A6"/>
+<text x="40.0" y="762.0" font-size="18" font-weight="700" fill="#1B2533" text-anchor="start">计划分三段管，越近越不能乱动</text>
+<rect x="40.0" y="780.0" width="397.6" height="88.0" rx="10" fill="#FFF6F5" stroke="#D93025" stroke-width="1.6"/>
+<text x="56.0" y="812.0" font-size="17.5" font-weight="700" fill="#B3261E" text-anchor="start">冻结区</text>
+<text x="56.0" y="838.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">已下发到现场。不自动改；要改得人批</text>
+<rect x="445.6" y="780.0" width="522.4" height="88.0" rx="10" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.6"/>
+<text x="461.6" y="812.0" font-size="17.5" font-weight="700" fill="#9A5B00" text-anchor="start">滚动区</text>
+<text x="461.6" y="838.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">已排未下发。授权内可自动微调</text>
+<rect x="976.0" y="780.0" width="616.0" height="88.0" rx="10" fill="#F3FAF6" stroke="#1E8E5A" stroke-width="1.6"/>
+<text x="992.0" y="812.0" font-size="17.5" font-weight="700" fill="#14693F" text-anchor="start">自由区</text>
+<text x="992.0" y="838.0" font-size="14" font-weight="400" fill="#1B2533" text-anchor="start">还远。随时重排，取最优</text>
+<path d="M40.0 884.0 L1590.0 884.0" stroke="#8793A6" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1596.0,884.0 1586.9,888.2 1586.9,879.8" fill="#8793A6"/>
+<text x="40.0" y="904.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">现在</text>
+<text x="1596.0" y="904.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="end">未来</text>
+<rect x="40.0" y="926.0" width="1560.0" height="124.0" rx="14" fill="#F8F9FB" stroke="#8793A6" stroke-width="1.4"/>
+<text x="60.0" y="958.0" font-size="17.5" font-weight="700" fill="#1B2533" text-anchor="start">闭环：计划不是排一次就完</text>
+<rect x="60.0" y="978.0" width="129.5" height="44.0" rx="22" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="124.8" y="1006.0" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">现场执行并报工</text>
+<path d="M193.5 1000.0 L210.1 1000.0" stroke="#8793A6" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="215.5,1000.0 207.3,1003.8 207.3,996.2" fill="#8793A6"/>
+<rect x="219.5" y="978.0" width="318.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="378.5" y="1006.0" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">和计划有偏差：缺料、故障、插单、质量问题</text>
+<path d="M541.5 1000.0 L558.1 1000.0" stroke="#8793A6" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="563.5,1000.0 555.3,1003.8 555.3,996.2" fill="#8793A6"/>
+<rect x="567.5" y="978.0" width="231.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="683.0" y="1006.0" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">偏差变成事件，叫醒排产智能体</text>
+<path d="M802.5 1000.0 L819.1 1000.0" stroke="#8793A6" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="824.5,1000.0 816.3,1003.8 816.3,996.2" fill="#8793A6"/>
+<rect x="828.5" y="978.0" width="158.5" height="44.0" rx="22" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="907.8" y="1006.0" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">只重排受影响的任务</text>
+<path d="M991.0 1000.0 L1007.6 1000.0" stroke="#8793A6" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polygon points="1013.0,1000.0 1004.8,1003.8 1004.8,996.2" fill="#8793A6"/>
+<rect x="1017.0" y="978.0" width="231.0" height="44.0" rx="22" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="1132.5" y="1006.0" font-size="14.5" font-weight="600" fill="#1B2533" text-anchor="middle">新方案进沙箱，回到上面的流程</text>
+</svg>

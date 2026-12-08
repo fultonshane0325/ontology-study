@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="850" viewBox="0 0 1640 850" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1640" height="850" fill="#FFFFFF"/>
+<text x="40.0" y="46.0" font-size="30" font-weight="700" fill="#1B2533" text-anchor="start">图 2　核心理念：四层分工、三个大脑、一条红线</text>
+<text x="40.0" y="76.0" font-size="16" font-weight="400" fill="#566275" text-anchor="start">本体是业务大脑，大模型是推理大脑，智能体是执行的手脚；人在最上面做决定</text>
+<rect x="60.0" y="110.0" width="820.0" height="96.0" rx="14" fill="#FFF3E0" stroke="#E08A00" stroke-width="2"/>
+<text x="84.0" y="150.0" font-size="23" font-weight="700" fill="#9A5B00" text-anchor="start">人</text>
+<text x="84.0" y="180.0" font-size="15.5" font-weight="400" fill="#1B2533" text-anchor="start">决策者：定规矩、批提案、选方案、处理例外</text>
+<rect x="60.0" y="250.0" width="820.0" height="110.0" rx="14" fill="#E6F5EC" stroke="#1E8E5A" stroke-width="2"/>
+<text x="84.0" y="290.0" font-size="23" font-weight="700" fill="#14693F" text-anchor="start">智能体 + 运行管控</text>
+<text x="84.0" y="320.0" font-size="15.5" font-weight="400" fill="#1B2533" text-anchor="start">执行的手脚：等事件叫它开工，按技能一步步做；每一步改系统都只能调受控的动作</text>
+<rect x="60.0" y="404.0" width="820.0" height="110.0" rx="14" fill="#F1ECFF" stroke="#7A5AF8" stroke-width="2"/>
+<text x="84.0" y="444.0" font-size="23" font-weight="700" fill="#5335C9" text-anchor="start">大模型</text>
+<text x="84.0" y="474.0" font-size="15.5" font-weight="400" fill="#1B2533" text-anchor="start">推理大脑：读上下文、理解、权衡、出多步计划；它只能“请求”用工具，不能自己动手</text>
+<rect x="60.0" y="558.0" width="820.0" height="110.0" rx="14" fill="#EAF1FF" stroke="#2F6FED" stroke-width="2"/>
+<text x="84.0" y="598.0" font-size="23" font-weight="700" fill="#1D4FC4" text-anchor="start">本体</text>
+<text x="84.0" y="628.0" font-size="15.5" font-weight="400" fill="#1B2533" text-anchor="start">业务大脑：有哪些对象、怎么关联、眼下什么状态、按什么规矩、能做哪些动作</text>
+<rect x="60.0" y="712.0" width="820.0" height="110.0" rx="14" fill="#F2F4F7" stroke="#8793A6" stroke-width="2"/>
+<text x="84.0" y="752.0" font-size="23" font-weight="700" fill="#3B4657" text-anchor="start">记录系统与设备</text>
+<text x="84.0" y="782.0" font-size="15.5" font-weight="400" fill="#1B2533" text-anchor="start">ERP、MES、WMS、设备控制……记已经发生的事，把账记准、把设备控好</text>
+<path d="M310.0 247.0 L310.0 216.2" stroke="#1E8E5A" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="310.0,209.0 315.1,219.9 304.9,219.9" fill="#1E8E5A"/>
+<path d="M630.0 209.0 L630.0 239.8" stroke="#E08A00" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="630.0,247.0 624.9,236.1 635.1,236.1" fill="#E08A00"/>
+<text x="296.0" y="233.0" font-size="14.5" font-weight="600" fill="#14693F" text-anchor="end">提案 + 证据</text>
+<text x="644.0" y="233.0" font-size="14.5" font-weight="600" fill="#9A5B00" text-anchor="start">批准 / 驳回 / 新规矩</text>
+<path d="M310.0 401.0 L310.0 370.2" stroke="#7A5AF8" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="310.0,363.0 315.1,373.9 304.9,373.9" fill="#7A5AF8"/>
+<path d="M630.0 363.0 L630.0 393.8" stroke="#1E8E5A" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="630.0,401.0 624.9,390.1 635.1,390.1" fill="#1E8E5A"/>
+<text x="296.0" y="387.0" font-size="14.5" font-weight="600" fill="#5335C9" text-anchor="end">下一步该调哪个工具</text>
+<text x="644.0" y="387.0" font-size="14.5" font-weight="600" fill="#14693F" text-anchor="start">上下文 + 工具说明 + 技能</text>
+<path d="M310.0 555.0 L310.0 524.2" stroke="#2F6FED" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="310.0,517.0 315.1,527.9 304.9,527.9" fill="#2F6FED"/>
+<path d="M630.0 517.0 L630.0 547.8" stroke="#1E8E5A" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="630.0,555.0 624.9,544.1 635.1,544.1" fill="#1E8E5A"/>
+<text x="296.0" y="541.0" font-size="14.5" font-weight="600" fill="#1D4FC4" text-anchor="end">对象子图、函数结果</text>
+<text x="644.0" y="541.0" font-size="14.5" font-weight="600" fill="#14693F" text-anchor="start">查对象 / 调函数 / 提动作</text>
+<path d="M310.0 709.0 L310.0 678.2" stroke="#12908A" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="310.0,671.0 315.1,681.9 304.9,681.9" fill="#12908A"/>
+<path d="M630.0 671.0 L630.0 701.8" stroke="#1E8E5A" stroke-width="2.8" fill="none" stroke-linejoin="round"/>
+<polygon points="630.0,709.0 624.9,698.1 635.1,698.1" fill="#1E8E5A"/>
+<text x="296.0" y="695.0" font-size="14.5" font-weight="600" fill="#0B6B66" text-anchor="end">数据接成对象</text>
+<text x="644.0" y="695.0" font-size="14.5" font-weight="600" fill="#14693F" text-anchor="start">动作回写</text>
+<path d="M880 459 L926 459 L926 767 L886 767" stroke="#D93025" stroke-width="3" fill="none" stroke-dasharray="9 6"/>
+<circle cx="926" cy="613" r="20" fill="#FFFFFF" stroke="#D93025" stroke-width="3"/>
+<text x="926.0" y="622.0" font-size="24" font-weight="700" fill="#D93025" text-anchor="middle">✕</text>
+<text x="956.0" y="591.0" font-size="14.5" font-weight="600" fill="#B3261E" text-anchor="start">红线：不许绕过本体直</text>
+<text x="956.0" y="612.0" font-size="14.5" font-weight="600" fill="#B3261E" text-anchor="start">连。权限、规则、审计</text>
+<text x="956.0" y="633.0" font-size="14.5" font-weight="600" fill="#B3261E" text-anchor="start">都在本体这一层；绕过</text>
+<text x="956.0" y="654.0" font-size="14.5" font-weight="600" fill="#B3261E" text-anchor="start">去就没人拦，事后也查</text>
+<text x="956.0" y="675.0" font-size="14.5" font-weight="600" fill="#B3261E" text-anchor="start">不清</text>
+<rect x="1130.0" y="110.0" width="470.0" height="470.0" rx="14" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.5"/>
+<text x="1152.0" y="148.0" font-size="19" font-weight="700" fill="#1B2533" text-anchor="start">智能体每转一圈都要回答的五个问题</text>
+<text x="1152.0" y="174.0" font-size="14.5" font-weight="400" fill="#566275" text-anchor="start">本体用五样东西一个个接住</text>
+<rect x="1148.0" y="196.0" width="434.0" height="66.0" rx="10" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1.2"/>
+<text x="1164.0" y="224.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">它眼里的业务长什么样？</text>
+<text x="1164.0" y="247.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">相关的一小块对象和关系</text>
+<rect x="1487.0" y="213.0" width="79.0" height="32.0" rx="16" fill="#2F6FED"/>
+<text x="1526.5" y="235.0" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">上下文</text>
+<rect x="1148.0" y="270.0" width="434.0" height="66.0" rx="10" fill="#F3FAF6" stroke="#1E8E5A" stroke-width="1.2"/>
+<text x="1164.0" y="298.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">它能动什么？</text>
+<text x="1164.0" y="321.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">动作 + 函数 + 对象查询</text>
+<rect x="1487.0" y="287.0" width="79.0" height="32.0" rx="16" fill="#1E8E5A"/>
+<text x="1526.5" y="309.0" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">工具箱</text>
+<rect x="1148.0" y="344.0" width="434.0" height="66.0" rx="10" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.2"/>
+<text x="1164.0" y="372.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">谁来拦它？</text>
+<text x="1164.0" y="395.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">提交条件、动作权限、预算</text>
+<rect x="1504.0" y="361.0" width="62.0" height="32.0" rx="16" fill="#E08A00"/>
+<text x="1535.0" y="383.0" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">边界</text>
+<rect x="1148.0" y="418.0" width="434.0" height="66.0" rx="10" fill="#F8F5FF" stroke="#7A5AF8" stroke-width="1.2"/>
+<text x="1164.0" y="446.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">谁叫它开工？</text>
+<text x="1164.0" y="469.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">对象新增、状态变化、阈值越线</text>
+<rect x="1487.0" y="435.0" width="79.0" height="32.0" rx="16" fill="#7A5AF8"/>
+<text x="1526.5" y="457.0" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">触发器</text>
+<rect x="1148.0" y="492.0" width="434.0" height="66.0" rx="10" fill="#F1FBFA" stroke="#12908A" stroke-width="1.2"/>
+<text x="1164.0" y="520.0" font-size="15.5" font-weight="500" fill="#1B2533" text-anchor="start">上一圈的事记不记得？</text>
+<text x="1164.0" y="543.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">记在对象上的事实和决策记录</text>
+<rect x="1504.0" y="509.0" width="62.0" height="32.0" rx="16" fill="#12908A"/>
+<text x="1535.0" y="531.0" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">记忆</text>
+<rect x="1130.0" y="604.0" width="470.0" height="200.0" rx="14" fill="#F8F9FB" stroke="#8793A6" stroke-width="1.5"/>
+<text x="1152.0" y="640.0" font-size="19" font-weight="700" fill="#1B2533" text-anchor="start">两个公式</text>
+<text x="1152.0" y="674.0" font-size="16" font-weight="600" fill="#1B2533" text-anchor="start">智能工业系统 ＝ 记录系统之上，加本体 + 智能体 + 运行管</text>
+<text x="1152.0" y="697.0" font-size="16" font-weight="600" fill="#1B2533" text-anchor="start">控</text>
+<text x="1152.0" y="728.0" font-size="16" font-weight="600" fill="#1B2533" text-anchor="start">业务处理 ＝ 本体 + 运行管控 + 大模型</text>
+<text x="1152.0" y="762.0" font-size="14.5" font-weight="400" fill="#566275" text-anchor="start">原来的系统不替换，回去做最拿手的事</text>
+</svg>

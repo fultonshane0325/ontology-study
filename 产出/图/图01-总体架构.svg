@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1486" viewBox="0 0 1640 1486" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1640" height="1486" fill="#FFFFFF"/>
+<text x="40.0" y="46.0" font-size="30" font-weight="700" fill="#1B2533" text-anchor="start">图 1　总体架构：记录系统之上，加一层本体、一层智能体运行管控，人只做决策</text>
+<text x="40.0" y="76.0" font-size="16" font-weight="400" fill="#566275" text-anchor="start">左侧箭头：数据自下而上读入，动作自上而下回写；右侧四项是贯穿各层的能力</text>
+<rect x="70.0" y="100.0" width="1230.0" height="104.0" rx="14" fill="#FFF3E0" stroke="#E08A00" stroke-width="1.8"/>
+<text x="88.0" y="142.0" font-size="20" font-weight="700" fill="#9A5B00" text-anchor="start">人</text>
+<text x="88.0" y="172.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">只做决策</text>
+<rect x="256.0" y="112.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="266.0" y="136.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">定目标和规矩</text>
+<text x="266.0" y="161.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">目标、规则、审批线、放权范围</text>
+<rect x="516.5" y="112.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="526.5" y="136.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">批提案</text>
+<text x="526.5" y="161.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">同意 / 驳回 / 改了再批</text>
+<rect x="777.0" y="112.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="787.0" y="136.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">选方案</text>
+<text x="787.0" y="161.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">在几个带取舍说明的方案里挑</text>
+<rect x="1037.5" y="112.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#E08A00" stroke-width="1.3"/>
+<text x="1047.5" y="136.6" font-size="17" font-weight="600" fill="#9A5B00" text-anchor="start">处理例外</text>
+<text x="1047.5" y="161.6" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">规则没覆盖到的情况</text>
+<rect x="70.0" y="220.0" width="1230.0" height="186.0" rx="14" fill="#FFFFFF" stroke="#C9D1DC" stroke-width="1.8"/>
+<text x="88.0" y="262.0" font-size="20" font-weight="700" fill="#1B2533" text-anchor="start">应用与交互层</text>
+<text x="88.0" y="292.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">人看到和用到的界面</text>
+<rect x="256.0" y="232.0" width="250.5" height="76.0" rx="9" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="1.3"/>
+<text x="266.0" y="256.2" font-size="16.5" font-weight="600" fill="#1B2533" text-anchor="start">待决策收件箱</text>
+<text x="266.0" y="280.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">所有要人拍板的事集中在这里</text>
+<rect x="516.5" y="232.0" width="250.5" height="76.0" rx="9" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="1.3"/>
+<text x="526.5" y="256.2" font-size="16.5" font-weight="600" fill="#1B2533" text-anchor="start">智能问数</text>
+<text x="526.5" y="280.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">用大白话问业务，给数、给图、给依据</text>
+<rect x="777.0" y="232.0" width="250.5" height="76.0" rx="9" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="1.3"/>
+<text x="787.0" y="256.2" font-size="16.5" font-weight="600" fill="#1B2533" text-anchor="start">智能排产</text>
+<text x="787.0" y="280.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">甘特工作台 + 多方案推演</text>
+<rect x="1037.5" y="232.0" width="250.5" height="76.0" rx="9" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="1.3"/>
+<text x="1047.5" y="256.2" font-size="16.5" font-weight="600" fill="#1B2533" text-anchor="start">生成式业务应用</text>
+<text x="1047.5" y="280.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">列表、详情、表单、看板由本体自动生</text>
+<text x="1047.5" y="298.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">成</text>
+<rect x="256.0" y="318.0" width="250.5" height="76.0" rx="9" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="1.3"/>
+<text x="266.0" y="342.2" font-size="16.5" font-weight="600" fill="#1B2533" text-anchor="start">对象浏览与图谱</text>
+<text x="266.0" y="366.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">搜索、筛选、沿关系下钻</text>
+<rect x="516.5" y="318.0" width="250.5" height="76.0" rx="9" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="1.3"/>
+<text x="526.5" y="342.2" font-size="16.5" font-weight="600" fill="#1B2533" text-anchor="start">现场与移动端</text>
+<text x="526.5" y="366.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">工位、巡检、报工、扫码</text>
+<rect x="777.0" y="318.0" width="250.5" height="76.0" rx="9" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="1.3"/>
+<text x="787.0" y="342.2" font-size="16.5" font-weight="600" fill="#1B2533" text-anchor="start">低代码搭建器</text>
+<text x="787.0" y="366.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">在自动生成的基础上拖拽定制</text>
+<rect x="1037.5" y="318.0" width="250.5" height="76.0" rx="9" fill="#F8F9FB" stroke="#C9D1DC" stroke-width="1.3"/>
+<text x="1047.5" y="342.2" font-size="16.5" font-weight="600" fill="#1B2533" text-anchor="start">开放接口与开发包</text>
+<text x="1047.5" y="366.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">按应用生成；外部智能体经工具协议接</text>
+<text x="1047.5" y="384.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">入</text>
+<rect x="70.0" y="422.0" width="1230.0" height="190.0" rx="14" fill="#E6F5EC" stroke="#1E8E5A" stroke-width="1.8"/>
+<text x="88.0" y="464.0" font-size="20" font-weight="700" fill="#14693F" text-anchor="start">智能体运行管控层</text>
+<text x="88.0" y="494.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">Harness：替大模型动手，</text>
+<text x="88.0" y="513.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">也管住它</text>
+<rect x="256.0" y="434.0" width="250.5" height="78.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="266.0" y="458.2" font-size="16.5" font-weight="600" fill="#14693F" text-anchor="start">智能体目录</text>
+<text x="266.0" y="482.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">职责段、触发器、技能、工具白名单、</text>
+<text x="266.0" y="500.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">身份</text>
+<rect x="516.5" y="434.0" width="250.5" height="78.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="526.5" y="458.2" font-size="16.5" font-weight="600" fill="#14693F" text-anchor="start">运行循环与编排</text>
+<text x="526.5" y="482.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">计划 → 调工具 → 看结果；事件接力</text>
+<rect x="777.0" y="434.0" width="250.5" height="78.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="787.0" y="458.2" font-size="16.5" font-weight="600" fill="#14693F" text-anchor="start">工具网关</text>
+<text x="787.0" y="482.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">工具只来自本体：查对象、调函数、提</text>
+<text x="787.0" y="500.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">动作</text>
+<rect x="1037.5" y="434.0" width="250.5" height="78.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="1047.5" y="458.2" font-size="16.5" font-weight="600" fill="#14693F" text-anchor="start">护栏与预算</text>
+<text x="1047.5" y="482.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">权限、步数、花费、断路器</text>
+<rect x="256.0" y="522.0" width="250.5" height="78.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="266.0" y="546.2" font-size="16.5" font-weight="600" fill="#14693F" text-anchor="start">提案与人审</text>
+<text x="266.0" y="570.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">后果重的事存成提案，带证据送人批</text>
+<rect x="516.5" y="522.0" width="250.5" height="78.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="526.5" y="546.2" font-size="16.5" font-weight="600" fill="#14693F" text-anchor="start">记忆</text>
+<text x="526.5" y="570.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">任务内是短期记忆；长期记忆落在本体</text>
+<text x="526.5" y="588.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">对象上</text>
+<rect x="777.0" y="522.0" width="250.5" height="78.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="787.0" y="546.2" font-size="16.5" font-weight="600" fill="#14693F" text-anchor="start">追踪与回放</text>
+<text x="787.0" y="570.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">每一步调了什么、花了多少、依据什么</text>
+<rect x="1037.5" y="522.0" width="250.5" height="78.0" rx="9" fill="#FFFFFF" stroke="#1E8E5A" stroke-width="1.3"/>
+<text x="1047.5" y="546.2" font-size="16.5" font-weight="600" fill="#14693F" text-anchor="start">评测与放权</text>
+<text x="1047.5" y="570.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">历史回放、上线门槛、自治等级升降</text>
+<rect x="70.0" y="628.0" width="1230.0" height="104.0" rx="14" fill="#F1ECFF" stroke="#7A5AF8" stroke-width="1.8"/>
+<text x="88.0" y="670.0" font-size="20" font-weight="700" fill="#5335C9" text-anchor="start">智能层</text>
+<text x="88.0" y="700.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">推理大脑和它的原料</text>
+<rect x="256.0" y="640.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.3"/>
+<text x="266.0" y="664.2" font-size="16.5" font-weight="600" fill="#5335C9" text-anchor="start">模型网关</text>
+<text x="266.0" y="688.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">多家模型、自带模型；配额、路由、脱</text>
+<text x="266.0" y="706.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">敏</text>
+<rect x="516.5" y="640.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.3"/>
+<text x="526.5" y="664.2" font-size="16.5" font-weight="600" fill="#5335C9" text-anchor="start">上下文组装</text>
+<text x="526.5" y="688.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">对象子图 + 文档片段 + 记忆</text>
+<rect x="777.0" y="640.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.3"/>
+<text x="787.0" y="664.2" font-size="16.5" font-weight="600" fill="#5335C9" text-anchor="start">技能库</text>
+<text x="787.0" y="688.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">一类事怎么办：步骤、工具、脚本</text>
+<rect x="1037.5" y="640.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#7A5AF8" stroke-width="1.3"/>
+<text x="1047.5" y="664.2" font-size="16.5" font-weight="600" fill="#5335C9" text-anchor="start">逻辑资产</text>
+<text x="1047.5" y="688.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">规则、预测、优化求解、仿真</text>
+<rect x="70.0" y="744.0" width="1230.0" height="46.0" rx="10" fill="#FDECEC" stroke="#D93025" stroke-width="1.8" stroke-dasharray="8 5"/>
+<text x="90.0" y="774.0" font-size="19" font-weight="700" fill="#B3261E" text-anchor="start">✕  红线</text>
+<text x="256.0" y="774.0" font-size="16.5" font-weight="500" fill="#B3261E" text-anchor="start">大模型和智能体只能经本体的三类工具读写（查对象、调函数、提动作），不得直连业务系统和数据库</text>
+<rect x="70.0" y="802.0" width="1230.0" height="404.0" rx="14" fill="#EAF1FF" stroke="#2F6FED" stroke-width="2.2"/>
+<text x="88.0" y="846.0" font-size="20" font-weight="700" fill="#1D4FC4" text-anchor="start">本体层</text>
+<text x="88.0" y="874.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">业务大脑：全景记忆、实</text>
+<text x="88.0" y="893.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">时状态、业务规则、动作</text>
+<text x="88.0" y="912.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">护栏</text>
+<rect x="256.0" y="814.0" width="1032.0" height="120.0" rx="10" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.2"/>
+<text x="270.0" y="840.0" font-size="16" font-weight="700" fill="#1D4FC4" text-anchor="start">语义（名词）：业务里有什么</text>
+<rect x="268.0" y="850.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="277.0" y="872.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">对象类型</text>
+<text x="277.0" y="896.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">订单、工单、设备、批次</text>
+<rect x="437.3" y="850.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="446.3" y="872.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">属性与值类型</text>
+<text x="446.3" y="896.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">含时间序列、结构体、派</text>
+<text x="446.3" y="914.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">生值</text>
+<rect x="606.7" y="850.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="615.7" y="872.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">链接</text>
+<text x="615.7" y="896.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">关系，也可自带属性</text>
+<rect x="776.0" y="850.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="785.0" y="872.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">接口</text>
+<text x="785.0" y="896.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">可排程、可追溯、可检验</text>
+<rect x="945.3" y="850.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="954.3" y="872.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">状态机</text>
+<text x="954.3" y="896.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">状态和允许的转换</text>
+<rect x="1114.7" y="850.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="1123.7" y="872.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">指标</text>
+<text x="1123.7" y="896.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">口径统一的度量</text>
+<rect x="256.0" y="944.0" width="1032.0" height="120.0" rx="10" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.2"/>
+<text x="270.0" y="970.0" font-size="16" font-weight="700" fill="#1D4FC4" text-anchor="start">动力（动词）：能做什么、怎么触发</text>
+<rect x="268.0" y="980.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="277.0" y="1002.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">动作</text>
+<text x="277.0" y="1026.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">参数、规则、提交条件、</text>
+<text x="277.0" y="1044.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">回写</text>
+<rect x="437.3" y="980.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="446.3" y="1002.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">函数</text>
+<text x="446.3" y="1026.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">规则、算法、模型、大模</text>
+<text x="446.3" y="1044.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">型</text>
+<rect x="606.7" y="980.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="615.7" y="1002.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">事件</text>
+<text x="615.7" y="1026.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">新增、变更、转换、越线</text>
+<rect x="776.0" y="980.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="785.0" y="1002.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">自动化</text>
+<text x="785.0" y="1026.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">事件 → 规则 → 动作或智</text>
+<text x="785.0" y="1044.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">能体</text>
+<rect x="945.3" y="980.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="954.3" y="1002.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">场景沙箱</text>
+<text x="954.3" y="1026.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">假设分析，不碰真数据</text>
+<rect x="1114.7" y="980.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="1123.7" y="1002.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">决策记录</text>
+<text x="1123.7" y="1026.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">谁、何时、凭什么、选了</text>
+<text x="1123.7" y="1044.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">啥</text>
+<rect x="256.0" y="1074.0" width="1032.0" height="120.0" rx="10" fill="#FFFFFF" stroke="#2F6FED" stroke-width="1.2"/>
+<text x="270.0" y="1100.0" font-size="16" font-weight="700" fill="#1D4FC4" text-anchor="start">引擎：怎么跑起来</text>
+<rect x="268.0" y="1110.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="277.0" y="1132.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">元数据服务</text>
+<text x="277.0" y="1156.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">本体定义的唯一来源</text>
+<rect x="437.3" y="1110.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="446.3" y="1132.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">对象库与索引</text>
+<text x="446.3" y="1156.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">读得快，含人和智能体的</text>
+<text x="446.3" y="1174.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">编辑</text>
+<rect x="606.7" y="1110.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="615.7" y="1132.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">对象集查询</text>
+<text x="615.7" y="1156.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">筛选、跳转、聚合、向量</text>
+<rect x="776.0" y="1110.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="785.0" y="1132.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">动作事务</text>
+<text x="785.0" y="1156.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">一起成功，或一起不做</text>
+<rect x="945.3" y="1110.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="954.3" y="1132.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">回写编排</text>
+<text x="954.3" y="1156.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">先外后内，失败不改</text>
+<rect x="1114.7" y="1110.0" width="161.3" height="74.0" rx="9" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1"/>
+<text x="1123.7" y="1132.8" font-size="16" font-weight="600" fill="#1D4FC4" text-anchor="start">事件总线</text>
+<text x="1123.7" y="1156.8" font-size="12.5" font-weight="400" fill="#566275" text-anchor="start">变化即事件，可订阅</text>
+<rect x="70.0" y="1222.0" width="1230.0" height="104.0" rx="14" fill="#E3F6F5" stroke="#12908A" stroke-width="1.8"/>
+<text x="88.0" y="1264.0" font-size="20" font-weight="700" fill="#0B6B66" text-anchor="start">连接与数据底座</text>
+<text x="88.0" y="1294.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">把散的数据接进来，把动作</text>
+<text x="88.0" y="1313.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">送回去</text>
+<rect x="256.0" y="1234.0" width="198.4" height="80.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.3"/>
+<text x="266.0" y="1258.2" font-size="16.5" font-weight="600" fill="#0B6B66" text-anchor="start">连接器</text>
+<text x="266.0" y="1282.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">工业协议、数据库、接口、文</text>
+<text x="266.0" y="1300.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">件、消息</text>
+<rect x="464.4" y="1234.0" width="198.4" height="80.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.3"/>
+<text x="474.4" y="1258.2" font-size="16.5" font-weight="600" fill="#0B6B66" text-anchor="start">三种同步</text>
+<text x="474.4" y="1282.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">批量、流式、变更捕获</text>
+<rect x="672.8" y="1234.0" width="198.4" height="80.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.3"/>
+<text x="682.8" y="1258.2" font-size="16.5" font-weight="600" fill="#0B6B66" text-anchor="start">管道与质量</text>
+<text x="682.8" y="1282.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">清洗、对齐、合并、校验、血</text>
+<text x="682.8" y="1300.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">缘</text>
+<rect x="881.2" y="1234.0" width="198.4" height="80.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.3"/>
+<text x="891.2" y="1258.2" font-size="16.5" font-weight="600" fill="#0B6B66" text-anchor="start">多模态存储</text>
+<text x="891.2" y="1282.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">关系、时序、文档、向量、文</text>
+<text x="891.2" y="1300.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">件</text>
+<rect x="1089.6" y="1234.0" width="198.4" height="80.0" rx="9" fill="#FFFFFF" stroke="#12908A" stroke-width="1.3"/>
+<text x="1099.6" y="1258.2" font-size="16.5" font-weight="600" fill="#0B6B66" text-anchor="start">回写通道</text>
+<text x="1099.6" y="1282.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">接口、连接器、文件、受控指</text>
+<text x="1099.6" y="1300.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">令</text>
+<rect x="70.0" y="1342.0" width="1230.0" height="104.0" rx="14" fill="#F2F4F7" stroke="#8793A6" stroke-width="1.8"/>
+<text x="88.0" y="1384.0" font-size="20" font-weight="700" fill="#3B4657" text-anchor="start">现场与已有系统</text>
+<text x="88.0" y="1414.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">不替换，各回各位：把账记</text>
+<text x="88.0" y="1433.0" font-size="13.5" font-weight="400" fill="#566275" text-anchor="start">准、把设备控好</text>
+<rect x="256.0" y="1354.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="266.0" y="1378.2" font-size="16.5" font-weight="600" fill="#3B4657" text-anchor="start">设备与控制</text>
+<text x="266.0" y="1402.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">PLC、DCS、SCADA、传感器、边缘网</text>
+<text x="266.0" y="1420.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">关</text>
+<rect x="516.5" y="1354.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="526.5" y="1378.2" font-size="16.5" font-weight="600" fill="#3B4657" text-anchor="start">记录系统</text>
+<text x="526.5" y="1402.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">ERP、MES、WMS、QMS、EAM、</text>
+<text x="526.5" y="1420.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">PLM、SRM、CRM</text>
+<rect x="777.0" y="1354.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="787.0" y="1378.2" font-size="16.5" font-weight="600" fill="#3B4657" text-anchor="start">文档与多媒体</text>
+<text x="787.0" y="1402.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">图纸、工艺文件、检验报告、视频</text>
+<rect x="1037.5" y="1354.0" width="250.5" height="80.0" rx="9" fill="#FFFFFF" stroke="#8793A6" stroke-width="1.3"/>
+<text x="1047.5" y="1378.2" font-size="16.5" font-weight="600" fill="#3B4657" text-anchor="start">外部数据</text>
+<text x="1047.5" y="1402.2" font-size="13" font-weight="400" fill="#566275" text-anchor="start">供应商、物流、行情、天气</text>
+<path d="M24.0 1416.0 L24.0 849.2" stroke="#12908A" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<polygon points="24.0,842.0 29.1,852.9 18.9,852.9" fill="#12908A"/>
+<path d="M48.0 842.0 L48.0 1408.8" stroke="#1E8E5A" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<polygon points="48.0,1416.0 42.9,1405.1 53.1,1405.1" fill="#1E8E5A"/>
+<rect x="14.0" y="1085.0" width="20.0" height="88.0" rx="4" fill="#FFFFFF"/>
+<text x="24.0" y="1103.0" font-size="15" font-weight="700" fill="#0B6B66" text-anchor="middle">数</text>
+<text x="24.0" y="1123.0" font-size="15" font-weight="700" fill="#0B6B66" text-anchor="middle">据</text>
+<text x="24.0" y="1143.0" font-size="15" font-weight="700" fill="#0B6B66" text-anchor="middle">读</text>
+<text x="24.0" y="1163.0" font-size="15" font-weight="700" fill="#0B6B66" text-anchor="middle">入</text>
+<rect x="38.0" y="1085.0" width="20.0" height="88.0" rx="4" fill="#FFFFFF"/>
+<text x="48.0" y="1103.0" font-size="15" font-weight="700" fill="#14693F" text-anchor="middle">动</text>
+<text x="48.0" y="1123.0" font-size="15" font-weight="700" fill="#14693F" text-anchor="middle">作</text>
+<text x="48.0" y="1143.0" font-size="15" font-weight="700" fill="#14693F" text-anchor="middle">回</text>
+<text x="48.0" y="1163.0" font-size="15" font-weight="700" fill="#14693F" text-anchor="middle">写</text>
+<rect x="1320.0" y="100.0" width="280.0" height="324.5" rx="14" fill="#FFF9EF" stroke="#E08A00" stroke-width="1.6"/>
+<text x="1338.0" y="136.0" font-size="20" font-weight="700" fill="#9A5B00" text-anchor="start">安全与治理</text>
+<circle cx="1344" cy="165" r="3" fill="#E08A00"/>
+<text x="1356.0" y="170.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">人和智能体同一套身份与权限</text>
+<circle cx="1344" cy="196" r="3" fill="#E08A00"/>
+<text x="1356.0" y="201.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">行 / 列 / 单元格级数据权限</text>
+<circle cx="1344" cy="227" r="3" fill="#E08A00"/>
+<text x="1356.0" y="232.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">动作权限 + 提交条件</text>
+<circle cx="1344" cy="258" r="3" fill="#E08A00"/>
+<text x="1356.0" y="263.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">智能体权限继承自人或项目</text>
+<circle cx="1344" cy="289" r="3" fill="#E08A00"/>
+<text x="1356.0" y="294.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">标记随数据流动</text>
+<circle cx="1344" cy="320" r="3" fill="#E08A00"/>
+<text x="1356.0" y="325.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">全量审计，可追责</text>
+<rect x="1320.0" y="440.5" width="280.0" height="324.5" rx="14" fill="#F8F5FF" stroke="#7A5AF8" stroke-width="1.6"/>
+<text x="1338.0" y="476.5" font-size="20" font-weight="700" fill="#5335C9" text-anchor="start">可观测与运营</text>
+<circle cx="1344" cy="505.5" r="3" fill="#7A5AF8"/>
+<text x="1356.0" y="510.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">智能体运行追踪</text>
+<circle cx="1344" cy="536.5" r="3" fill="#7A5AF8"/>
+<text x="1356.0" y="541.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">成本、配额、用量</text>
+<circle cx="1344" cy="567.5" r="3" fill="#7A5AF8"/>
+<text x="1356.0" y="572.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">动作成功率与时延</text>
+<circle cx="1344" cy="598.5" r="3" fill="#7A5AF8"/>
+<text x="1356.0" y="603.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">数据新鲜度与健康</text>
+<circle cx="1344" cy="629.5" r="3" fill="#7A5AF8"/>
+<text x="1356.0" y="634.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">告警、断路与复盘</text>
+<rect x="1320.0" y="781.0" width="280.0" height="324.5" rx="14" fill="#F5F8FF" stroke="#2F6FED" stroke-width="1.6"/>
+<text x="1338.0" y="817.0" font-size="20" font-weight="700" fill="#1D4FC4" text-anchor="start">建模与研发运维</text>
+<circle cx="1344" cy="846.0" r="3" fill="#2F6FED"/>
+<text x="1356.0" y="851.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">本体建模工作台</text>
+<circle cx="1344" cy="877.0" r="3" fill="#2F6FED"/>
+<text x="1356.0" y="882.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">AI 建模助手（生成的是配置）</text>
+<circle cx="1344" cy="908.0" r="3" fill="#2F6FED"/>
+<text x="1356.0" y="913.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">设计检查（反面模式）</text>
+<circle cx="1344" cy="939.0" r="3" fill="#2F6FED"/>
+<text x="1356.0" y="944.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">分支、提案、审阅、回滚</text>
+<circle cx="1344" cy="970.0" r="3" fill="#2F6FED"/>
+<text x="1356.0" y="975.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">业务问题题库当验收</text>
+<circle cx="1344" cy="1001.0" r="3" fill="#2F6FED"/>
+<text x="1356.0" y="1006.0" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">测试、发布、多环境</text>
+<rect x="1320.0" y="1121.5" width="280.0" height="324.5" rx="14" fill="#F1FBFA" stroke="#12908A" stroke-width="1.6"/>
+<text x="1338.0" y="1157.5" font-size="20" font-weight="700" fill="#0B6B66" text-anchor="start">解决方案包</text>
+<circle cx="1344" cy="1186.5" r="3" fill="#12908A"/>
+<text x="1356.0" y="1191.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">行业模板：对象、动作、规则、智</text>
+<text x="1356.0" y="1212.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">能体、页面打成包</text>
+<circle cx="1344" cy="1238.5" r="3" fill="#12908A"/>
+<text x="1356.0" y="1243.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">安装时重新绑定数据源</text>
+<circle cx="1344" cy="1269.5" r="3" fill="#12908A"/>
+<text x="1356.0" y="1274.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">升级推送 + 最后一公里定制</text>
+<circle cx="1344" cy="1300.5" r="3" fill="#12908A"/>
+<text x="1356.0" y="1305.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">多工厂复制：同一套本体，各厂各</text>
+<text x="1356.0" y="1326.5" font-size="14.5" font-weight="400" fill="#1B2533" text-anchor="start">自的数据</text>
+<text x="1460.0" y="90.0" font-size="15" font-weight="500" fill="#566275" text-anchor="middle">贯穿各层的能力</text>
+</svg>
